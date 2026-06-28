@@ -1,2 +1,7 @@
-# my-first-repo
-Network scanning tool using Python
+# Network Scanner
+
+Simple Python tool for scanning local networks.
+
+## Features
+- IP scanning
+- Host detection
